@@ -32,7 +32,7 @@ export function Navbar() {
           </div>
 
           <div className="hidden md:flex items-center gap-3">
-            <a href="#" className="text-[14px] text-white/60 hover:text-white transition-colors px-3 py-2">Sign in</a>
+            <a href="https://realtyavatar-dashboard.vercel.app/login" className="text-[14px] text-white/60 hover:text-white transition-colors px-3 py-2">Sign in</a>
             <a href="#pricing" className="btn-primary text-[14px] !py-2.5 !px-5">Start Free Trial</a>
           </div>
 
