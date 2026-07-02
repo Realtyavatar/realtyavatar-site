@@ -97,7 +97,7 @@ export function PricingSection() {
                   </div>
                 ))}
               </div>
-              <a href="/signup" className={plan.highlight ? "btn-primary w-full justify-center" : "btn-secondary w-full justify-center"}>
+              <a href="https://realtyavatar-dashboard.vercel.app/signup" className={plan.highlight ? "btn-primary w-full justify-center" : "btn-secondary w-full justify-center"}>
                 {plan.cta}
               </a>
             </div>
@@ -140,7 +140,7 @@ export function PricingSection() {
                 <p className="text-[13px] text-white/40 mb-1">Add to any plan</p>
                 <p className="text-[40px] font-bold text-gold leading-none">$399</p>
                 <p className="text-[13px] text-white/40">/month</p>
-                <a href="/signup" className="mt-4 inline-block px-7 py-3 rounded-full text-[14px] font-semibold text-black transition-opacity hover:opacity-90"
+                <a href="https://realtyavatar-dashboard.vercel.app/signup" className="mt-4 inline-block px-7 py-3 rounded-full text-[14px] font-semibold text-black transition-opacity hover:opacity-90"
                   style={{ background: "linear-gradient(135deg, #d4a03c, #f0c96e)" }}>
                   Add to My Plan
                 </a>
