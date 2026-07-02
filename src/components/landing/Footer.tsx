@@ -10,8 +10,8 @@ export function Footer() {
         </div>
         <p className="text-[12px] text-white/25">© 2026 RealtyAvatar. All rights reserved.</p>
         <div className="flex items-center gap-6">
-          {["Privacy", "Terms", "Contact"].map(l => (
-            <a key={l} href="#" className="text-[12px] text-white/30 hover:text-white/60 transition-colors">{l}</a>
+          {[["Privacy", "/privacy"], ["Terms", "/terms"], ["Contact", "mailto:hello@realtyavatar.ai"]].map(([l, href]) => (
+            <a key={l} href={href} className="text-[12px] text-white/30 hover:text-white/60 transition-colors">{l}</a>
           ))}
         </div>
       </div>
